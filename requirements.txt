@@ -1,0 +1,5 @@
+# Hebrew Transcriber — cross-platform (macOS / Windows), fully offline after first run
+faster-whisper>=1.2.1
+flet==0.28.3
+sounddevice>=0.5.1
+numpy
